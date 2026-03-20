@@ -7,9 +7,9 @@
 - [x] Task: Create Dynamic Property Route
     - [x] Create `app/properties/[id]/page.tsx`
     - [x] Set up basic layout and reuse existing navigation
-- [ ] Task: Project Scaffolding
-    - [ ] Define shared constants for property data (to match design)
-    - [ ] Create placeholder components for major sections using shadcn primitives
+- [x] Task: Project Scaffolding
+    - [x] Define shared constants for property data (to match design)
+    - [x] Create placeholder components for major sections using shadcn primitives
 
 ## Phase 2: Visual Elements & Layout
 - [ ] Task: Implement Main Gallery Section
