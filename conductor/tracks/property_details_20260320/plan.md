@@ -4,9 +4,9 @@
 - [x] Task: Initialize shadcn/ui
     - [x] Run `npx shadcn@latest init` (using `nova` style and `@/` alias)
     - [x] Add base components: `button`, `input`, `badge`, `card`, `avatar`, `separator`, `carousel`, `toggle-group`, `accordion`, `skeleton`
-- [ ] Task: Create Dynamic Property Route
-    - [ ] Create `app/properties/[id]/page.tsx`
-    - [ ] Set up basic layout and reuse existing navigation
+- [x] Task: Create Dynamic Property Route
+    - [x] Create `app/properties/[id]/page.tsx`
+    - [x] Set up basic layout and reuse existing navigation
 - [ ] Task: Project Scaffolding
     - [ ] Define shared constants for property data (to match design)
     - [ ] Create placeholder components for major sections using shadcn primitives
