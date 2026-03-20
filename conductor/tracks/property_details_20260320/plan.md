@@ -1,12 +1,15 @@
 # Implementation Plan: Implement Property Details Screen
 
-## Phase 1: Setup and Basic Route
+## Phase 1: Setup and UI Framework
+- [ ] Task: Initialize shadcn/ui
+    - [ ] Run `npx shadcn@latest init` (using `nova` style and `@/` alias)
+    - [ ] Add base components: `button`, `input`, `badge`, `card`, `avatar`, `separator`, `carousel`, `toggle-group`, `accordion`, `skeleton`
 - [ ] Task: Create Dynamic Property Route
     - [ ] Create `app/properties/[id]/page.tsx`
     - [ ] Set up basic layout and reuse existing navigation
 - [ ] Task: Project Scaffolding
     - [ ] Define shared constants for property data (to match design)
-    - [ ] Create placeholder components for major sections
+    - [ ] Create placeholder components for major sections using shadcn primitives
 
 ## Phase 2: Visual Elements & Layout
 - [ ] Task: Implement Main Gallery Section

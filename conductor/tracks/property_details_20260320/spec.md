@@ -28,7 +28,10 @@ The user arrives at this page from the "Home/Discover Screen" after clicking on 
 
 ## Technical Requirements
 - **Framework**: Next.js 16.2.0 (App Router).
+- **UI Framework**: [shadcn/ui](https://ui.shadcn.com/) (initialized with `nova` style).
+- **Required Components**:
+    - `button`, `input`, `badge`, `card`, `avatar`, `separator`, `carousel`, `toggle-group`, `accordion`, `skeleton`.
 - **Styling**: Tailwind CSS 4.0 (using modern features and @theme blocks).
-- **Icons**: Lucide React (for consistency with the home page) or Material Symbols as specified in the design.
+- **Icons**: Lucide React (standard for the project).
 - **Responsiveness**: Fully responsive from mobile to desktop.
-- **Components**: Break down the page into clean, reusable React components.
+- **Components**: Break down the page into clean, reusable React components using shadcn primitives.

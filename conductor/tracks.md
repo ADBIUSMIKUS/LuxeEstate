@@ -4,5 +4,5 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-- [ ] **Track: Implement Property Details Screen**
+- [~] **Track: Implement Property Details Screen**
   *Link: [./tracks/property_details_20260320/](./tracks/property_details_20260320/)*
