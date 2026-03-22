@@ -22,12 +22,12 @@
     - [x] Create the agent information component and action buttons
 
 ## Phase 3: Content and Functional Sections
-- [ ] Task: Build Feature Grid and About Section
-    - [ ] Implement the 4-item property features grid
-    - [ ] Create the "About this home" text block with "Read more" toggle
-- [ ] Task: Implement Amenities and Calculator
-    - [ ] Build the two-column amenities list
-    - [ ] Replicate the "Estimated Payment" callout and mortgage calculator button
+- [x] Task: Build Feature Grid and About Section
+    - [x] Implement the 4-item property features grid
+    - [x] Create the "About this home" text block with "Read more" toggle
+- [x] Task: Implement Amenities and Calculator
+    - [x] Build the two-column amenities list
+    - [x] Replicate the "Estimated Payment" callout and mortgage calculator button
 
 ## Phase 4: Polish and Validation
 - [ ] Task: Responsive Design & Polish
