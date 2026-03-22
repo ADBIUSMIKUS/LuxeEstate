@@ -30,9 +30,9 @@
     - [x] Replicate the "Estimated Payment" callout and mortgage calculator button
 
 ## Phase 4: Polish and Validation
-- [ ] Task: Responsive Design & Polish
-    - [ ] Ensure layout transitions correctly on mobile devices
-    - [ ] Add transitions for hover states and interactive elements
-- [ ] Task: Validation against Design
-    - [ ] Review implementation against `prd/resources/property_details_screen/`
-    - [ ] Fix any visual discrepancies or layout issues
+- [x] Task: Responsive Design & Polish
+    - [x] Ensure layout transitions correctly on mobile devices
+    - [x] Add transitions for hover states and interactive elements
+- [x] Task: Validation against Design
+    - [x] Review implementation against `prd/resources/property_details_screen/`
+    - [x] Fix any visual discrepancies or layout issues
