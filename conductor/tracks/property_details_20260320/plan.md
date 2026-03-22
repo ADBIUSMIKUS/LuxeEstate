@@ -12,14 +12,14 @@
     - [x] Create placeholder components for major sections using shadcn primitives
 
 ## Phase 2: Visual Elements & Layout
-- [ ] Task: Implement Main Gallery Section
-    - [ ] Replicate the large featured image with tags
-    - [ ] Create the "View All Photos" button overlay
-    - [ ] Implement the thumbnail carousel with basic scroll behavior
-- [ ] Task: Create the Sidebar and Header
-    - [ ] Implement the sticky sidebar layout for desktop
-    - [ ] Build the price and location header
-    - [ ] Create the agent information component and action buttons
+- [x] Task: Implement Main Gallery Section
+    - [x] Replicate the large featured image with tags
+    - [x] Create the "View All Photos" button overlay
+    - [x] Implement the thumbnail carousel with basic scroll behavior
+- [x] Task: Create the Sidebar and Header
+    - [x] Implement the sticky sidebar layout for desktop
+    - [x] Build the price and location header
+    - [x] Create the agent information component and action buttons
 
 ## Phase 3: Content and Functional Sections
 - [ ] Task: Build Feature Grid and About Section

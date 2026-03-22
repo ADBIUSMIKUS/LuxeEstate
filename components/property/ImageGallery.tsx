@@ -34,18 +34,16 @@ export function ImageGallery({ images }: ImageGalleryProps) {
         </Button>
       </div>
 
-      {/* Thumbnail Carousel */}
       <Carousel className="w-full">
         <CarouselContent className="-ml-4">
           {images.map((src, index) => (
             <CarouselItem key={index} className="pl-4 basis-auto">
-              <div className={`w-48 aspect-[4/3] rounded-lg overflow-hidden cursor-pointer transition-all ${index === 0 ? 'ring-2 ring-mosque ring-offset-2 ring-offset-[#EEF6F6]' : 'opacity-70 hover:opacity-100'}`}>
+              <div className={`relative w-48 aspect-[4/3] rounded-lg overflow-hidden cursor-pointer transition-all ${index === 0 ? 'ring-2 ring-mosque ring-offset-2 ring-offset-[#EEF6F6]' : 'opacity-70 hover:opacity-100'}`}>
                 <Image 
                   src={src} 
                   alt={`Property view ${index + 1}`}
-                  width={192}
-                  height={144}
-                  className="w-full h-full object-cover"
+                  fill
+                  className="object-cover"
                 />
               </div>
             </CarouselItem>
