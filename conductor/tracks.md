@@ -9,5 +9,5 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-- [ ] **Track: Connect Next.js to Supabase and seed 30+ properties based on design baseline**
+- [x] **Track: Connect Next.js to Supabase and seed 30+ properties based on design baseline**
   *Link: [./tracks/setup_supabase_seed_20260326/](./tracks/setup_supabase_seed_20260326/)*
