@@ -1,0 +1,5 @@
+# Track setup_supabase_seed_20260326 Context
+
+- [Specification](./spec.md)
+- [Implementation Plan](./plan.md)
+- [Metadata](./metadata.json)
