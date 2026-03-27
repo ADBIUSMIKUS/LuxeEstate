@@ -9,6 +9,10 @@
 - **Fonts**: [Inter](https://rsms.me/inter/) (primary), [Geist](https://vercel.com/font) (secondary)
 - **Icons**: [Lucide React](https://lucide.dev/)
 
+## Backend & Database
+- **Database**: [Supabase Postgres](https://supabase.com/)
+- **Auth**: [Supabase Auth](https://supabase.com/auth)
+
 ## Development Environment
 - **Environment**: Node.js
 - **Package Manager**: npm
